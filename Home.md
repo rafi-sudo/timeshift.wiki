@@ -240,7 +240,7 @@ Preparing to unpack .../06-libx11-6_2%3a1.6.4-3ubuntu0.4_armhf.deb ...
    1. di BTRFS
      Snapshot hanya mencatat perubahan tanpa memindahkan data dengan kata lain btrfs membuat file recovery saat data dirubah/sering digunakan/dipakai, jadi sangat cepat dan hemat ruang. Punya keterbatasan di sistem Ubuntu ada yang support btrfs ada yang tidak, jadi harus dikonvert dulu jika sistem reserved ubuntu bukan btrfs, biasanya sistem mempunyai format btrfs jika kernelnya yang terbaru, atau juga sudah ada secara default, silakan cek dulu apakah punya sistem btrfs dengan `lsmod | grep btrfs` atau liat di list dengan `lsmod` atau liat di `lsblk` `blkid`, jika keluar output syntax nama module kernel brfs di Terminal CLI Ubuntu berarti sistem pakai recovery btrfs.
    2. di RSYNC
-     Snapshot menyalin data dari sumber ke tujuan dan bisa diset dengan hard link untuk menghemat ruang, mungkin lebih lambat karena menyalin data semua, terutama jika banyak file yang berubah, disebabkan data disalin dengan hard link , jika file asli dibackup ke tujuan lalu dirubah maka dibuatkan hardlink harus .
+     Snapshot menyalin data dari sumber ke tujuan dan bisa diset dengan hard link untuk menghemat ruang, mungkin lebih lambat karena menyalin data semua, terutama jika banyak file yang berubah, disebabkan data disalin dengan hard link , jika file asli dibackup ke tujuan lalu dirubah maka dibuatkan hardlink.
 2. Pilih di disk dan direktori mana tempat backup, direkomendasikan di storage eksternal / khusus backup.
 ![Screenshot_2024-11-09_06-24-06](https://github.com/user-attachments/assets/d8fbad76-1075-447f-89d2-2f848f2be909)
 3. Lalu pilih Backup rutin setaip kapan, Harian, Mingguan, Bulanan, bahkan tahunan dan berapa kali dalam membuat snapshot dalam waktu tertentu
